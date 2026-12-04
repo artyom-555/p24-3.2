@@ -1,0 +1,19 @@
+name: dependency_lab
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  custom_ui_kit:
+    git:
+      url: https://github.com/company/custom_ui_kit.git
+      ref: 0123456789abcdef0123456789abcdef01234567
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
