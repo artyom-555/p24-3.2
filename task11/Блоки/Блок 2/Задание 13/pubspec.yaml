@@ -1,0 +1,19 @@
+name: dependency_lab
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  private_widgets:
+    git:
+      url: git@gitlab.com:enterprise/private_widgets.git
+      ref: main
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+

@@ -1,0 +1,14 @@
+name: sample_plugin
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.sample_plugin
+        pluginClass: SamplePlugin

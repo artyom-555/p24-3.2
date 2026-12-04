@@ -1,0 +1,25 @@
+name: dependency_lab
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  module_a:
+    path: ../module_a
+  module_b:
+    path: ../module_b
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+dependency_overrides:
+  shared_git_pkg:
+    git:
+      url: https://github.com/company/shared_git_pkg.git
+      ref: stable
