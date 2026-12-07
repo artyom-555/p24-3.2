@@ -1,0 +1,9 @@
+targets:
+  $default:
+    builders:
+      flutter_gen_runner:
+        options:
+          output: lib/gen/
+          integrations:
+            flutter_svg: true
+            lottie: true

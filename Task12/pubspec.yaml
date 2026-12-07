@@ -1,0 +1,80 @@
+name: tusk12
+description: Assets practice
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10+1
+  lottie: ^3.1.0
+  provider: ^6.1.2
+  path_provider: ^2.1.3
+  archive: ^3.6.1
+  flutter_blurhash: ^0.8.2
+  flutter_markdown: ^0.7.3
+  path_drawing: ^1.0.1
+  vector_graphics: ^1.1.11
+  shared_ui:
+    path: packages/shared_ui
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.8
+  flutter_gen_runner: ^5.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/heavy/
+    - assets/icons/
+    - assets/animations/
+    - assets/data/
+    - assets/db/
+    - assets/docs/
+    - assets/audio/
+    - assets/certs/
+    - assets/webp/
+    - assets/gallery/
+    - assets/pdd/
+    - assets/zip/
+  fonts:
+    - family: Brand
+      fonts:
+        - asset: assets/fonts/Ubuntu-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Ubuntu-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Ubuntu-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Ubuntu-Italic.ttf
+          style: italic
+    - family: PTSerif
+      fonts:
+        - asset: assets/fonts/PT_Serif-Web-Regular.ttf
+    - family: PTSans
+      fonts:
+        - asset: assets/fonts/PT_Sans-Web-Regular.ttf
+    - family: PTMono
+      fonts:
+        - asset: assets/fonts/PTM55FT.ttf
+    - family: Varela
+      fonts:
+        - asset: assets/fonts/VarelaRound-Regular.ttf
+    - family: GFSDidot
+      fonts:
+        - asset: assets/fonts/GFSDidot-Regular.ttf
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+    - family: MyIcons
+      fonts:
+        - asset: assets/fonts/MyIcons.ttf
+    - family: AppIcons
+      fonts:
+        - asset: assets/fonts/AppIcons.ttf
